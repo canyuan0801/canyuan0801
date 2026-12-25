@@ -84,7 +84,7 @@ Know how to stop in the infinite flow, to avoid being washed away by water</div>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            2747 Commits
+                            2750 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -192,7 +192,7 @@ Know how to stop in the infinite flow, to avoid being washed away by water</div>
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    766 added, 766 removed
+                                    602k added, 69k removed
                                 </div>
                             </section>
                             <section>
@@ -2577,6 +2577,11 @@ Know how to stop in the infinite flow, to avoid being washed away by water</div>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
                         </g>
                     </g>
                 </svg>
@@ -3054,6 +3059,7 @@ Know how to stop in the infinite flow, to avoid being washed away by water</div>
                                     <rect class="day" x="0" y="19" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="0" y="34" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="0" y="49" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="64" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </g>
                         </svg>
@@ -3258,7 +3264,7 @@ Know how to stop in the infinite flow, to avoid being washed away by water</div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                                         </svg>
-                                        23.8k
+                                        23.9k
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -3323,7 +3329,7 @@ Know how to stop in the infinite flow, to avoid being washed away by water</div>
                 <div class="row">
                     <section class="people">
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAABgQFBwP/xAAqEAABBAEDAwMDBQAAAAAAAAABAgMEEQUABiESEzEUI0EHUaEiQmGRwf/EABgBAAIDAAAAAAAAAAAAAAAAAAMEAQIF/8QAIhEAAQMDBAMBAAAAAAAAAAAAAQACAwQRIRITMYFBYXGx/9oADAMBAAIRAxEAPwDhBmyJWRkqYdZW4pS0M44qPWUCrIqjxeo2Q3pj8NNEGXJjPvhse4guckjweQL1N2krF5MSYE53tvyJa3Gu04UPBCKJ5AvoutQHPpvHyWakuZBKfVyw4tS3G7CCT+gjnxXxpGSY7hJJsnoIQ6JoDRwPHpMsC8cvEQ9FfihotlZcKnfa5NBZuv7+2r7EOMOY9lUovLdrlSBYP50RxkA7UjysTg3wuPfX6h0dxqJ4FOfJvkADxq5wu5GMfFcaU4yolwqs2PgD/NGpqgtJzftBq6XW0Yt1f8QaIzGw+OmQsxHmL95cnusKpwNA2LI5A4/GiW4fqaZ+GTBgxy3kHlU6+n2+0lB4qvII1v07b8LJY51uV3i2+SytIcIBTzxoez9LNpr6nFY9zrZAQkiQsWL+aPOs+J4tqkyU9K48R4Qnbm72fQj1apMifjkhtpTYtBsCy4P3faz41b42azkmlyWFSUpWrkBkeaF/OtDw+zMFt55c/Fwe1Jvs9SnVqHTfiif5OkaWmk2A035+2pc4FxLMKzJNtoEgv8wv/9k=" width="28" height="28" alt="" />
-                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAwUECAIGB//EACgQAAEDAwIFBQEBAAAAAAAAAAECAxEEBSEAEgYTMUGBB1FhcZEisf/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAaEQADAQEBAQAAAAAAAAAAAAAAAQIRITED/9oADAMBAAIRAxEAPwC0S3AhwIIUVFJUISSIETnp3H34Oqw8RH1j4+ubF0srz1ktSHHEUzVK+tkK2qIlyCSokYkgJJBgAGTZgCr51WCpgtFI5GCFAxkK7ETmR7xGJIbVTpobexTNgBllCW0CegCQP9GsrprwtJI0r0d4kv8AdqGutXGLARfbYtLbjqUhIeSRIUQMAj4wZBGuj6TMUbaKqrqnl7SptsOrTKCSgkzIOBnpPwdMaOobq6VqoZ3ctxIWnekpMHOQYI8jT+VOp1iqe88MVGobiEIdUVGSP5gTgZJ/fjpnUG41ZYLQcRsdWqIQgqIHczI6funI0jvtupa55o1Le8jAO4iIIV2PuAfA0XxcCVrwls1Ly21FpoLRnaoDbJicAz9ZjTEdNBpWUU7KWmhCE4A86NqsJP/Z" width="28" height="28" alt="" />
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAwUECAIGB//EACoQAAEDAwMCBQUBAAAAAAAAAAECAxEABCEFEjEGQQcTUWFxFCKBkfCx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABoRAAMBAQEBAAAAAAAAAAAAAAABAiERMQP/2gAMAwEAAhEDEQA/ALRrdShwIUFFRSVCEmIETnicjHf8GqwdQnxj6+1RjVNEee0TSkOOItmrV9TSVbVRLkElZPEkbSQYA5qzIF35t2CpjyikfTwDuBjO71E9x+sSQaVbpsdPYtmwAyyhLac8AJj/AEVldNeFJJGl+DvUmv6rY32ldYsBvXNMWEOOhO0PJIkEgYn4wZBFdGpMxZtouru6eVBU22HVplJJQSZkHAzxNMrO4Rd2rT7O7y3Ehad6CkwciQYI+DT+VOp0Knc8MSbhEQhDpkyR9sCcDM/3aoGpXhty0HEBLqzwhO8gesyP71pz3pHr2m2t8+0blsrIwDuIiCFdvcD9ClS4sCV18JbNy8ttSmmg4gTtUkbZx2B9z7cUxHFBtGUW7CWmhCE4A/NGq0iT/9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAABQYCBwMECP/EADEQAAEDAwEGBAMJAAAAAAAAAAECAwQABRESBgcTITFRIjJigRRBU2GCkZKhpLHBwv/EABUBAQEAAAAAAAAAAAAAAAAAAAQD/8QAGxEAAwADAQEAAAAAAAAAAAAAAAECBBIhAxH/2gAMAwEAAhEDEQA/AMe5GMX7PPa+plH52M/4pk3dbRWuz7DWpi5XNiK6tta0tqUNZHEI5Dr1rT3CxybfI+xTS/26xVcv7r5N9uLU96S43DDSc6RkpCVkLx+GferZzU30Pgw7h/DoaHwXQJDckriK8aXArwEHt3qSuCDlMh0A8+mf7oDs1bLha7AxEnzTMda5NqU2BhscgDRdt9SUAK0ZHpoOu3RjWvBT3MyGLdZXVP5K3WkltI+eC4jr70Ziw3Le5AjojuPRJEj4dwlWQ0g61ZOB3GPce6/sW0lmzW7RnzHr95X807XC6SIKUJj6ANIPNNPzKl06aI4fm4lJMNSLclUlZjrHCGOWOgx+tTFvi48tVbdd4d2iutqajwdWFjJQvsfVVkwXFS7fFkuHSt1pK1BHIZPajpSXctH/2Q==" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABQYCAwQH/8QALBAAAQMDAgQEBwEAAAAAAAAAAQIDBAAFESExBhITYRQWIkEHFUNRUnGB8P/EABYBAQEBAAAAAAAAAAAAAAAAAAIDBP/EABoRAAIDAQEAAAAAAAAAAAAAAAECAAMREgT/2gAMAwEAAhEDEQA/ADLim40R9988jTSS4o/YAZNBuD7LxTxhHF2buLFvjrJWzHKSfT7Zxv8A2jvE8VzyteAyhbi/COgJTufQar+F95+XcNWFpdw6niiW0tBnK0gIOSTrsQNax3EgDJv81YcnZvcYfiurjyggSGsBwJ2zj27VWc5o/wARMJVLbkoc6q3WgFK5cZIzrj/bUDUk53poehsk68ORGaOwkAlZAAGpOwrlvBnmVm9PmyQmXLMJDpZQ99FC1nGo1xT1cJLjst2Orl6KMYSB3pdUybelF3hvvtTI6uQcq8IWPcKTsao9QZYK7SjbHZ6K6FlM14OSzjm0wAcbDtrQ96GeodKnHiNXCcZ0kEyuQnqA4OPx/XatEYqT1EpWoAL0GewpLUOBC1nTkz//2Q==" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABgcFBP/EACkQAAEDAgUEAgIDAAAAAAAAAAECAwQFEQAGEyExEiJBcRRhB4FRkcH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgME/8QAHBEBAAMAAgMAAAAAAAAAAAAAAQACAwQSERMh/9oADAMBAAIRAxEAPwAtOzM29+OTNiIUy44LCwAKDqWPH7xP6LRqnmLugRluIF+/xthKuEcozZ9PrcIyKHNJPyWmjdu54PrGvlzK8JujjQmOyW21FaVtK2U2T4tve3jE9LdCWzp3YTq9Cfy3IjPNvNLIcR1Fl0FTbnJG38HGlnxvMFXr6pcZ2Y/HLSUNrQobgbG/SbXvfFPptLozFKmuMRuhoJUvSdI1QgDzubfXGJJl0V2uRpEuAt9qPrqSlDewHB/3C0usbXMrKBTa1JreYqpTfhIWGmXCnVBs5ZFwPq/H7xzx8vv5XpjqOllD7lnZDLJJaQCSABf1z6GKA/Aj0ZdPgU9Gmy2gHq5Uo25UfJxi1B1c+nzpTx6XnGegqRtYWPH9nGn1FqoyBp1RJg0ic9MiPxtBBaWkoDalE6hIsEfQ9YXUGh0yJCVFhOLprbDq0aSF7K3uF9xvuCMGqbSo4TTnm1OtL1UrUULt1H7w3lNIU+oKSO0BI9WweLiffMO2zZn/2Q==" width="28" height="28" alt="" />
@@ -3543,7 +3549,7 @@ Know how to stop in the infinite flow, to avoid being washed away by water</div>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 25 Dec 2026, 02:36:36 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 26 Dec 2026, 02:37:36 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
